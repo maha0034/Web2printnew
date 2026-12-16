@@ -418,7 +418,7 @@ const pages = {
     const HOME_CATS = ['office-deco', 'giveaways', 'printing', 'office-supplies'].map(getCat);
     $('#app').innerHTML = `
       <section class="hero hero-slider" aria-roledescription="carousel" aria-label="${t('site_name')}">
-        ${heroSlides().map((sl, i) => `<div class="hero-slide${i ? '' : ' active'}" style="--img:url('assets/images/${sl.img}')"${i ? ' inert aria-hidden="true"' : ''}>
+        ${heroSlides().map((sl, i) => `<div class="hero-slide${i ? '' : ' active'}" style="--img:url('/assets/images/${sl.img}')"${i ? ' inert aria-hidden="true"' : ''}>
           ${i ? `<h2>${sl.title}</h2>` : `<h1>${sl.title}</h1>`}
           <p>${sl.sub}</p>
           <a class="btn btn-red" href="${sl.href}">${sl.cta}</a>
