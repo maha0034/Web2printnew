@@ -1,0 +1,10 @@
+---
+// Shared shell for every page behind the login: header mount + main content mount.
+// script.js fills #site-header and #app based on the page name.
+import Base from './Base.astro';
+const { title, page } = Astro.props;
+---
+<Base title={title} page={page}>
+  <div id="site-header"></div>
+  <main id="app"></main>
+</Base>
