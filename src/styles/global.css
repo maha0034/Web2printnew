@@ -7,8 +7,8 @@
 
 /* ===== Tokens ===== */
 :root {
-  --red: #cd171d;         /* SGL primary red, design guide p. 10 */
-  --red-dark: #a71314;    /* red shade (K25), design guide p. 10 */
+  --red: #cd171d;         /* SGL primary red */
+  --red-dark: #a71314;    /* SGL hover */
   --ink: #111;
   --muted: #6b6b6b;
   --line: #e2e2e2;
